@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Go Karts Go!</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="lobby" class="screen">
+      <h1>Go Karts Go!</h1>
+      <div id="trackSelection">
+        <h2>Select Track:</h2>
+        <div id="trackButtons">
+          <button class="track-btn active" data-track="speed-oval">Speed Oval</button>
+          <button class="track-btn" data-track="serpents-path">Serpent's Path</button>
+          <button class="track-btn" data-track="grand-colosseum">Grand Colosseum</button>
+        </div>
+      </div>
+      <div id="playerList">
+        <p>Waiting for players...</p>
+      </div>
+      <button id="startButton">Start Race</button>
+      <p class="instructions">
+        Controls: Arrow Keys or WASD<br>
+        ↑/W: Accelerate | ↓/S: Brake/Reverse | ←→/A/D: Steer | Space: Jump
+      </p>
+    </div>
+
+    <div id="countdown" class="screen hidden">
+      <h1 id="countdownText">3</h1>
+    </div>
+
+    <div id="game" class="screen hidden">
+      <div id="gameInfo">
+        <div id="lapCounter">Lap: <span id="currentLap">0</span>/3</div>
+        <div id="speedometer">Speed: <span id="currentSpeed">0</span></div>
+        <div id="timer">Time: <span id="currentTime">0:00.0</span></div>
+      </div>
+      <button id="exitButton">Exit to Lobby</button>
+    </div>
+
+    <div id="results" class="screen hidden">
+      <h1>Race Complete!</h1>
+      <div id="resultsList"></div>
+      <button id="returnButton">Return to Lobby</button>
+    </div>
+
+    <div id="notification" class="hidden"></div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+  <div id="minimapContainer">
+    <canvas id="minimap"></canvas>
+  </div>
+  <div id="leaderboard"></div>
+
+  <script src="client.js"></script>
+</body>
+</html>

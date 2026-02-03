@@ -1,0 +1,13 @@
+{
+  "name": "go-karts-go",
+  "version": "1.0.0",
+  "description": "Browser-based multiplayer racing game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "express": "^4.18.2"
+  }
+}
